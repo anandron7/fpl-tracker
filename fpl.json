@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-28T19:57:07.239896+00:00",
+  "updated_at_utc": "2026-11-29T02:01:37.327639+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,21 +8,21 @@
   },
   "overall": {
     "points": 714,
-    "rank": 591082,
+    "rank": 592175,
     "event_points": 33,
-    "event_rank": 228567
+    "event_rank": 236306
   },
   "gameweek": {
     "current": 12,
     "entry_history": {
       "event": 12,
-      "points": 2,
-      "total_points": 683,
-      "rank": 3497822,
-      "rank_sort": 4006007,
-      "overall_rank": 1051209,
-      "percentile_rank": 35,
-      "overall_rank_percentage": "9",
+      "points": 33,
+      "total_points": 714,
+      "rank": 236307,
+      "rank_sort": 243000,
+      "overall_rank": 592175,
+      "percentile_rank": 5,
+      "overall_rank_percentage": "5",
       "bank": 11,
       "value": 1024,
       "event_transfers": 0,
@@ -63,7 +63,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 66,
       "form": "5.8",
-      "selected_by_percent": "9.2"
+      "selected_by_percent": "9.3"
     },
     {
       "player_id": 4,
@@ -114,7 +114,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 60,
       "form": "7.2",
-      "selected_by_percent": "17.6"
+      "selected_by_percent": "17.7"
     },
     {
       "player_id": 40,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 58,
       "form": "6.0",
-      "selected_by_percent": "37.4"
+      "selected_by_percent": "37.3"
     },
     {
       "player_id": 346,
@@ -472,13 +472,13 @@
     },
     {
       "event": 12,
-      "points": 2,
-      "total_points": 683,
-      "rank": 3497822,
-      "rank_sort": 4006007,
-      "overall_rank": 1051209,
-      "percentile_rank": 35,
-      "overall_rank_percentage": "9",
+      "points": 33,
+      "total_points": 714,
+      "rank": 236307,
+      "rank_sort": 243000,
+      "overall_rank": 592175,
+      "percentile_rank": 5,
+      "overall_rank_percentage": "5",
       "bank": 11,
       "value": 1024,
       "event_transfers": 0,
@@ -789,7 +789,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 104051,
+      "entry_rank": 104213,
       "entry_last_rank": 176461,
       "league_type": "s",
       "standings": null
@@ -797,7 +797,7 @@
     {
       "id": 249,
       "name": "USA",
-      "entry_rank": 20904,
+      "entry_rank": 20943,
       "entry_last_rank": 34746,
       "league_type": "s",
       "standings": null
@@ -805,7 +805,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 590982,
+      "entry_rank": 592074,
       "entry_last_rank": 1025004,
       "league_type": "s",
       "standings": null
@@ -813,7 +813,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 591082,
+      "entry_rank": 592175,
       "entry_last_rank": 1025426,
       "league_type": "s",
       "standings": null
@@ -1055,7 +1055,7 @@
     {
       "id": 431163,
       "name": "NBC Sports League",
-      "entry_rank": 20972,
+      "entry_rank": 21011,
       "entry_last_rank": 34850,
       "league_type": "s",
       "standings": null
@@ -1198,7 +1198,7 @@
     {
       "id": 2430021,
       "name": "Second Chance",
-      "entry_rank": 309813,
+      "entry_rank": 311007,
       "entry_last_rank": 837454,
       "league_type": "s",
       "standings": null
