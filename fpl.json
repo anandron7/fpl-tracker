@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T13:28:55.576151+00:00",
+  "updated_at_utc": "2026-12-01T05:45:15.551913+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,9 +8,9 @@
   },
   "overall": {
     "points": 738,
-    "rank": 870654,
+    "rank": 870621,
     "event_points": 57,
-    "event_rank": 1817281
+    "event_rank": 1817166
   },
   "gameweek": {
     "current": 12,
@@ -45,7 +45,7 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 63,
-      "form": "5.2",
+      "form": "6.3",
       "selected_by_percent": "9.4"
     },
     {
@@ -62,7 +62,7 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 66,
-      "form": "5.8",
+      "form": "6.7",
       "selected_by_percent": "9.5"
     },
     {
@@ -96,15 +96,15 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 78,
-      "form": "4.5",
-      "selected_by_percent": "51.2"
+      "form": "3.0",
+      "selected_by_percent": "51.1"
     },
     {
       "player_id": 366,
       "name": "Wirtz",
       "club": "LIV",
       "position": "MID",
-      "price": 7.6,
+      "price": 7.7,
       "squad_position": 5,
       "captain": false,
       "vice_captain": false,
@@ -114,14 +114,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 67,
       "form": "9.0",
-      "selected_by_percent": "20.7"
+      "selected_by_percent": "22.6"
     },
     {
       "player_id": 40,
       "name": "Rogers",
       "club": "CHE",
       "position": "MID",
-      "price": 8.3,
+      "price": 8.2,
       "squad_position": 6,
       "captain": false,
       "vice_captain": false,
@@ -131,7 +131,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 59,
       "form": "3.0",
-      "selected_by_percent": "53.7"
+      "selected_by_percent": "53.2"
     },
     {
       "player_id": 124,
@@ -147,15 +147,15 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 76,
-      "form": "4.5",
-      "selected_by_percent": "49.6"
+      "form": "5.3",
+      "selected_by_percent": "49.2"
     },
     {
       "player_id": 68,
       "name": "Tavernier",
       "club": "BOU",
       "position": "MID",
-      "price": 6.8,
+      "price": 6.9,
       "squad_position": 8,
       "captain": false,
       "vice_captain": false,
@@ -164,8 +164,8 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 76,
-      "form": "6.0",
-      "selected_by_percent": "35.4"
+      "form": "7.0",
+      "selected_by_percent": "35.8"
     },
     {
       "player_id": 166,
@@ -181,8 +181,8 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 58,
-      "form": "6.0",
-      "selected_by_percent": "36.8"
+      "form": "5.0",
+      "selected_by_percent": "36.4"
     },
     {
       "player_id": 346,
@@ -198,15 +198,15 @@
       "news": "",
       "chance_of_playing_next_round": 100,
       "season_points": 55,
-      "form": "5.0",
-      "selected_by_percent": "19.8"
+      "form": "6.0",
+      "selected_by_percent": "19.7"
     },
     {
       "player_id": 379,
       "name": "Isak",
       "club": "LIV",
       "position": "FWD",
-      "price": 9.4,
+      "price": 9.5,
       "squad_position": 11,
       "captain": false,
       "vice_captain": true,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 68,
       "form": "4.2",
-      "selected_by_percent": "29.8"
+      "selected_by_percent": "30.2"
     },
     {
       "player_id": 572,
@@ -232,8 +232,8 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 60,
-      "form": "4.5",
-      "selected_by_percent": "14.2"
+      "form": "5.7",
+      "selected_by_percent": "14.3"
     },
     {
       "player_id": 60,
@@ -249,8 +249,8 @@
       "news": "",
       "chance_of_playing_next_round": null,
       "season_points": 60,
-      "form": "7.0",
-      "selected_by_percent": "5.7"
+      "form": "7.3",
+      "selected_by_percent": "5.8"
     },
     {
       "player_id": 504,
@@ -266,8 +266,8 @@
       "news": "Ankle injury - 75% chance of playing",
       "chance_of_playing_next_round": 75,
       "season_points": 71,
-      "form": "4.8",
-      "selected_by_percent": "11.8"
+      "form": "4.3",
+      "selected_by_percent": "11.4"
     },
     {
       "player_id": 480,
@@ -283,8 +283,8 @@
       "news": "",
       "chance_of_playing_next_round": 100,
       "season_points": 54,
-      "form": "5.5",
-      "selected_by_percent": "10.0"
+      "form": "6.7",
+      "selected_by_percent": "10.7"
     }
   ],
   "chips": [
@@ -789,7 +789,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 150142,
+      "entry_rank": 150150,
       "entry_last_rank": 176461,
       "league_type": "s",
       "standings": null
@@ -797,7 +797,7 @@
     {
       "id": 249,
       "name": "USA",
-      "entry_rank": 30072,
+      "entry_rank": 30071,
       "entry_last_rank": 34746,
       "league_type": "s",
       "standings": null
@@ -805,7 +805,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 870331,
+      "entry_rank": 870298,
       "entry_last_rank": 1025004,
       "league_type": "s",
       "standings": null
@@ -813,7 +813,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 870654,
+      "entry_rank": 870621,
       "entry_last_rank": 1025426,
       "league_type": "s",
       "standings": null
@@ -1055,7 +1055,7 @@
     {
       "id": 431163,
       "name": "NBC Sports League",
-      "entry_rank": 30161,
+      "entry_rank": 30160,
       "entry_last_rank": 34850,
       "league_type": "s",
       "standings": null
@@ -1198,7 +1198,7 @@
     {
       "id": 2430021,
       "name": "Second Chance",
-      "entry_rank": 650148,
+      "entry_rank": 650109,
       "entry_last_rank": 837454,
       "league_type": "s",
       "standings": null
