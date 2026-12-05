@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T22:28:58.549553+00:00",
+  "updated_at_utc": "2026-12-05T07:38:06.852481+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -10,7 +10,7 @@
     "points": 791,
     "rank": 774132,
     "event_points": 53,
-    "event_rank": 2101316
+    "event_rank": 2101313
   },
   "gameweek": {
     "current": 13,
@@ -46,7 +46,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "2.8",
-      "selected_by_percent": "42.5"
+      "selected_by_percent": "42.4"
     },
     {
       "player_id": 112,
@@ -63,7 +63,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 70,
       "form": "4.2",
-      "selected_by_percent": "23.9"
+      "selected_by_percent": "23.6"
     },
     {
       "player_id": 566,
@@ -80,7 +80,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 61,
       "form": "6.0",
-      "selected_by_percent": "6.2"
+      "selected_by_percent": "6.6"
     },
     {
       "player_id": 115,
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 83,
       "form": "3.5",
-      "selected_by_percent": "51.5"
+      "selected_by_percent": "51.4"
     },
     {
       "player_id": 40,
@@ -114,7 +114,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 61,
       "form": "2.8",
-      "selected_by_percent": "46.6"
+      "selected_by_percent": "45.4"
     },
     {
       "player_id": 124,
@@ -131,14 +131,14 @@
       "chance_of_playing_next_round": null,
       "season_points": 79,
       "form": "4.8",
-      "selected_by_percent": "48.0"
+      "selected_by_percent": "47.7"
     },
     {
       "player_id": 366,
       "name": "Wirtz",
       "club": "LIV",
       "position": "MID",
-      "price": 7.8,
+      "price": 7.9,
       "squad_position": 7,
       "captain": false,
       "vice_captain": false,
@@ -148,7 +148,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 77,
       "form": "11.0",
-      "selected_by_percent": "30.3"
+      "selected_by_percent": "31.0"
     },
     {
       "player_id": 154,
@@ -165,14 +165,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 53,
       "form": "2.0",
-      "selected_by_percent": "19.5"
+      "selected_by_percent": "18.8"
     },
     {
       "player_id": 138,
       "name": "Kostoulas",
       "club": "BHA",
       "position": "FWD",
-      "price": 5.6,
+      "price": 5.5,
       "squad_position": 9,
       "captain": false,
       "vice_captain": false,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 50,
       "form": "1.2",
-      "selected_by_percent": "6.1"
+      "selected_by_percent": "6.0"
     },
     {
       "player_id": 411,
@@ -206,7 +206,7 @@
       "name": "Evanilson",
       "club": "BOU",
       "position": "FWD",
-      "price": 6.7,
+      "price": 6.8,
       "squad_position": 11,
       "captain": false,
       "vice_captain": false,
@@ -216,14 +216,14 @@
       "chance_of_playing_next_round": null,
       "season_points": 76,
       "form": "6.0",
-      "selected_by_percent": "31.9"
+      "selected_by_percent": "32.1"
     },
     {
       "player_id": 497,
       "name": "Dubravka",
       "club": "TOT",
       "position": "GK",
-      "price": 3.9,
+      "price": 3.8,
       "squad_position": 12,
       "captain": false,
       "vice_captain": false,
@@ -233,7 +233,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 0,
       "form": "0.0",
-      "selected_by_percent": "13.3"
+      "selected_by_percent": "13.2"
     },
     {
       "player_id": 8,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 58,
       "form": "1.8",
-      "selected_by_percent": "42.8"
+      "selected_by_percent": "42.3"
     },
     {
       "player_id": 286,
@@ -267,14 +267,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 60,
       "form": "3.0",
-      "selected_by_percent": "8.1"
+      "selected_by_percent": "8.0"
     },
     {
       "player_id": 277,
       "name": "Egan",
       "club": "HUL",
       "position": "DEF",
-      "price": 4.0,
+      "price": 3.9,
       "squad_position": 15,
       "captain": false,
       "vice_captain": false,
@@ -284,7 +284,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 38,
       "form": "0.5",
-      "selected_by_percent": "5.4"
+      "selected_by_percent": "5.3"
     }
   ],
   "chips": [
@@ -813,7 +813,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 133747,
+      "entry_rank": 133751,
       "entry_last_rank": 150141,
       "league_type": "s",
       "standings": null
