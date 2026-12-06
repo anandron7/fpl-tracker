@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-05T23:59:31.421781+00:00",
+  "updated_at_utc": "2026-12-06T07:25:12.167845+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -10,17 +10,17 @@
     "points": 833,
     "rank": 755685,
     "event_points": 46,
-    "event_rank": 2415359
+    "event_rank": 2415360
   },
   "gameweek": {
     "current": 14,
     "entry_history": {
       "event": 14,
       "points": 46,
-      "total_points": 791,
+      "total_points": 833,
       "rank": 2433382,
       "rank_sort": 2435810,
-      "overall_rank": 774133,
+      "overall_rank": 755989,
       "percentile_rank": 25,
       "overall_rank_percentage": "7",
       "bank": 24,
@@ -87,7 +87,7 @@
       "name": "De Cuyper",
       "club": "BHA",
       "position": "DEF",
-      "price": 5.6,
+      "price": 5.7,
       "squad_position": 4,
       "captain": false,
       "vice_captain": false,
@@ -97,14 +97,14 @@
       "chance_of_playing_next_round": null,
       "season_points": 89,
       "form": "4.0",
-      "selected_by_percent": "52.1"
+      "selected_by_percent": "52.2"
     },
     {
       "player_id": 40,
       "name": "Rogers",
       "club": "CHE",
       "position": "MID",
-      "price": 8.1,
+      "price": 8.0,
       "squad_position": 5,
       "captain": false,
       "vice_captain": false,
@@ -114,7 +114,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 64,
       "form": "2.8",
-      "selected_by_percent": "44.5"
+      "selected_by_percent": "44.4"
     },
     {
       "player_id": 366,
@@ -131,14 +131,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 79,
       "form": "9.2",
-      "selected_by_percent": "32.4"
+      "selected_by_percent": "32.5"
     },
     {
       "player_id": 453,
       "name": "Barnes",
       "club": "NEW",
       "position": "MID",
-      "price": 6.3,
+      "price": 6.4,
       "squad_position": 7,
       "captain": false,
       "vice_captain": true,
@@ -148,7 +148,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 75,
       "form": "6.6",
-      "selected_by_percent": "20.3"
+      "selected_by_percent": "20.4"
     },
     {
       "player_id": 124,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 70,
       "form": "6.6",
-      "selected_by_percent": "23.3"
+      "selected_by_percent": "23.4"
     },
     {
       "player_id": 411,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 95,
       "form": "5.4",
-      "selected_by_percent": "76.8"
+      "selected_by_percent": "76.9"
     },
     {
       "player_id": 79,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 78,
       "form": "5.2",
-      "selected_by_percent": "32.2"
+      "selected_by_percent": "32.1"
     },
     {
       "player_id": 497,
@@ -267,14 +267,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 58,
       "form": "1.4",
-      "selected_by_percent": "42.4"
+      "selected_by_percent": "42.3"
     },
     {
       "player_id": 286,
       "name": "Belloumi",
       "club": "HUL",
       "position": "MID",
-      "price": 5.2,
+      "price": 5.1,
       "squad_position": 15,
       "captain": false,
       "vice_captain": false,
@@ -503,10 +503,10 @@
     {
       "event": 14,
       "points": 46,
-      "total_points": 791,
+      "total_points": 833,
       "rank": 2433382,
       "rank_sort": 2435810,
-      "overall_rank": 774133,
+      "overall_rank": 755989,
       "percentile_rank": 25,
       "overall_rank_percentage": "7",
       "bank": 24,
@@ -855,7 +855,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 136130,
+      "entry_rank": 136136,
       "entry_last_rank": 133739,
       "league_type": "s",
       "standings": null
