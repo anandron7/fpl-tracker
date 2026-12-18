@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-18T05:12:54.940712+00:00",
+  "updated_at_utc": "2026-12-18T12:36:20.073719+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,9 +8,9 @@
   },
   "overall": {
     "points": 897,
-    "rank": 957137,
+    "rank": 957138,
     "event_points": 59,
-    "event_rank": 4726402
+    "event_rank": 4726401
   },
   "gameweek": {
     "current": 15,
@@ -63,7 +63,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.6",
-      "selected_by_percent": "40.3"
+      "selected_by_percent": "40.2"
     },
     {
       "player_id": 115,
@@ -80,7 +80,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 91,
       "form": "3.2",
-      "selected_by_percent": "53.6"
+      "selected_by_percent": "53.7"
     },
     {
       "player_id": 334,
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 79,
       "form": "4.6",
-      "selected_by_percent": "13.6"
+      "selected_by_percent": "13.8"
     },
     {
       "player_id": 40,
@@ -114,7 +114,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 74,
       "form": "4.4",
-      "selected_by_percent": "41.3"
+      "selected_by_percent": "41.4"
     },
     {
       "player_id": 124,
@@ -131,7 +131,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 92,
       "form": "4.4",
-      "selected_by_percent": "48.9"
+      "selected_by_percent": "49.0"
     },
     {
       "player_id": 366,
@@ -165,7 +165,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 80,
       "form": "7.2",
-      "selected_by_percent": "23.9"
+      "selected_by_percent": "23.7"
     },
     {
       "player_id": 79,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 80,
       "form": "3.8",
-      "selected_by_percent": "31.8"
+      "selected_by_percent": "32.0"
     },
     {
       "player_id": 411,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 101,
       "form": "6.2",
-      "selected_by_percent": "78.1"
+      "selected_by_percent": "78.2"
     },
     {
       "player_id": 346,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 75,
       "season_points": 72,
       "form": "6.6",
-      "selected_by_percent": "26.9"
+      "selected_by_percent": "26.8"
     },
     {
       "player_id": 1,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": 75,
       "season_points": 72,
       "form": "3.0",
-      "selected_by_percent": "22.2"
+      "selected_by_percent": "21.9"
     },
     {
       "player_id": 566,
@@ -284,7 +284,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 68,
       "form": "4.0",
-      "selected_by_percent": "7.4"
+      "selected_by_percent": "7.3"
     }
   ],
   "chips": [
@@ -879,7 +879,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 167880,
+      "entry_rank": 167884,
       "entry_last_rank": 147320,
       "league_type": "s",
       "standings": null
@@ -895,7 +895,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 956496,
+      "entry_rank": 956497,
       "entry_last_rank": 829711,
       "league_type": "s",
       "standings": null
@@ -903,7 +903,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 957137,
+      "entry_rank": 957138,
       "entry_last_rank": 830119,
       "league_type": "s",
       "standings": null
