@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T23:51:22.533811+00:00",
+  "updated_at_utc": "2026-12-20T04:53:13.625913+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,9 +8,9 @@
   },
   "overall": {
     "points": 978,
-    "rank": 440428,
+    "rank": 440473,
     "event_points": 85,
-    "event_rank": 29976
+    "event_rank": 30017
   },
   "gameweek": {
     "current": 16,
@@ -87,7 +87,7 @@
       "name": "De Cuyper",
       "club": "BHA",
       "position": "DEF",
-      "price": 5.7,
+      "price": 5.8,
       "squad_position": 4,
       "captain": false,
       "vice_captain": true,
@@ -182,14 +182,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.3",
-      "selected_by_percent": "26.8"
+      "selected_by_percent": "26.9"
     },
     {
       "player_id": 411,
       "name": "Haaland",
       "club": "MCI",
       "position": "FWD",
-      "price": 15.8,
+      "price": 15.9,
       "squad_position": 10,
       "captain": true,
       "vice_captain": false,
@@ -257,7 +257,7 @@
       "name": "Silva",
       "club": "BOU",
       "position": "DEF",
-      "price": 5.2,
+      "price": 5.3,
       "squad_position": 14,
       "captain": false,
       "vice_captain": false,
@@ -917,7 +917,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 80479,
+      "entry_rank": 80495,
       "entry_last_rank": 167846,
       "league_type": "s",
       "standings": null
@@ -925,7 +925,7 @@
     {
       "id": 249,
       "name": "USA",
-      "entry_rank": 16629,
+      "entry_rank": 16630,
       "entry_last_rank": 33121,
       "league_type": "s",
       "standings": null
@@ -933,7 +933,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 440330,
+      "entry_rank": 440375,
       "entry_last_rank": 956497,
       "league_type": "s",
       "standings": null
@@ -941,7 +941,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 440428,
+      "entry_rank": 440473,
       "entry_last_rank": 957138,
       "league_type": "s",
       "standings": null
@@ -1183,7 +1183,7 @@
     {
       "id": 431163,
       "name": "NBC Sports League",
-      "entry_rank": 16682,
+      "entry_rank": 16683,
       "entry_last_rank": 33221,
       "league_type": "s",
       "standings": null
@@ -1326,7 +1326,7 @@
     {
       "id": 2430021,
       "name": "Second Chance",
-      "entry_rank": 246285,
+      "entry_rank": 246347,
       "entry_last_rank": 830752,
       "league_type": "s",
       "standings": null
