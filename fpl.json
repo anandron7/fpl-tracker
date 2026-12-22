@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T16:41:55.942396+00:00",
+  "updated_at_utc": "2026-12-22T22:59:54.196108+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,7 +8,7 @@
   },
   "overall": {
     "points": 1014,
-    "rank": 412852,
+    "rank": 412850,
     "event_points": 121,
     "event_rank": 18429
   },
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 105,
       "form": "5.8",
-      "selected_by_percent": "54.9"
+      "selected_by_percent": "55.0"
     },
     {
       "player_id": 40,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "30.4"
+      "selected_by_percent": "30.1"
     },
     {
       "player_id": 346,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.0",
-      "selected_by_percent": "28.7"
+      "selected_by_percent": "28.8"
     },
     {
       "player_id": 109,
@@ -233,7 +233,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 90,
       "form": "6.2",
-      "selected_by_percent": "28.5"
+      "selected_by_percent": "28.6"
     },
     {
       "player_id": 15,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 77,
       "form": "4.4",
-      "selected_by_percent": "19.8"
+      "selected_by_percent": "19.9"
     },
     {
       "player_id": 8,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "38.7"
+      "selected_by_percent": "38.6"
     },
     {
       "player_id": 334,
@@ -917,7 +917,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 77251,
+      "entry_rank": 77253,
       "entry_last_rank": 167846,
       "league_type": "s",
       "standings": null
@@ -925,7 +925,7 @@
     {
       "id": 249,
       "name": "USA",
-      "entry_rank": 15616,
+      "entry_rank": 15615,
       "entry_last_rank": 33121,
       "league_type": "s",
       "standings": null
@@ -933,7 +933,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 412756,
+      "entry_rank": 412754,
       "entry_last_rank": 956497,
       "league_type": "s",
       "standings": null
@@ -941,7 +941,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 412852,
+      "entry_rank": 412850,
       "entry_last_rank": 957138,
       "league_type": "s",
       "standings": null
@@ -1183,7 +1183,7 @@
     {
       "id": 431163,
       "name": "NBC Sports League",
-      "entry_rank": 15668,
+      "entry_rank": 15667,
       "entry_last_rank": 33221,
       "league_type": "s",
       "standings": null
