@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-21T22:35:24.123411+00:00",
+  "updated_at_utc": "2026-12-22T06:38:59.812078+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -17,12 +17,12 @@
     "entry_history": {
       "event": 16,
       "points": 121,
-      "total_points": 1012,
+      "total_points": 1014,
       "rank": 16428,
       "rank_sort": 16762,
-      "overall_rank": 388398,
+      "overall_rank": 395515,
       "percentile_rank": 1,
-      "overall_rank_percentage": "3",
+      "overall_rank_percentage": "4",
       "bank": 3,
       "value": 1025,
       "event_transfers": 2,
@@ -53,7 +53,7 @@
       "name": "Calafiori",
       "club": "ARS",
       "position": "DEF",
-      "price": 5.6,
+      "price": 5.5,
       "squad_position": 2,
       "captain": false,
       "vice_captain": false,
@@ -63,7 +63,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "39.1"
+      "selected_by_percent": "39.0"
     },
     {
       "player_id": 64,
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 105,
       "form": "5.0",
-      "selected_by_percent": "54.7"
+      "selected_by_percent": "54.8"
     },
     {
       "player_id": 40,
@@ -148,7 +148,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 98,
       "form": "9.4",
-      "selected_by_percent": "24.3"
+      "selected_by_percent": "24.4"
     },
     {
       "player_id": 124,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.0",
-      "selected_by_percent": "28.3"
+      "selected_by_percent": "28.4"
     },
     {
       "player_id": 411,
@@ -216,14 +216,14 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "31.4"
+      "selected_by_percent": "31.0"
     },
     {
       "player_id": 109,
       "name": "Verbruggen",
       "club": "BHA",
       "position": "GK",
-      "price": 4.9,
+      "price": 5.0,
       "squad_position": 12,
       "captain": false,
       "vice_captain": false,
@@ -233,7 +233,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 90,
       "form": "5.5",
-      "selected_by_percent": "28.4"
+      "selected_by_percent": "28.5"
     },
     {
       "player_id": 15,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 77,
       "form": "4.4",
-      "selected_by_percent": "19.7"
+      "selected_by_percent": "19.8"
     },
     {
       "player_id": 566,
@@ -917,7 +917,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 74324,
+      "entry_rank": 74326,
       "entry_last_rank": 167846,
       "league_type": "s",
       "standings": null
@@ -1326,7 +1326,7 @@
     {
       "id": 2430021,
       "name": "Second Chance",
-      "entry_rank": 208585,
+      "entry_rank": 208586,
       "entry_last_rank": 830752,
       "league_type": "s",
       "standings": null
