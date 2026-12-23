@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T13:39:52.379948+00:00",
+  "updated_at_utc": "2026-12-23T20:38:19.996534+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,7 +8,7 @@
   },
   "overall": {
     "points": 1014,
-    "rank": 412851,
+    "rank": 412850,
     "event_points": 121,
     "event_rank": 18429
   },
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 105,
       "form": "5.8",
-      "selected_by_percent": "55.0"
+      "selected_by_percent": "55.1"
     },
     {
       "player_id": 40,
@@ -165,7 +165,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 98,
       "form": "9.4",
-      "selected_by_percent": "24.7"
+      "selected_by_percent": "24.8"
     },
     {
       "player_id": 411,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "29.7"
+      "selected_by_percent": "29.5"
     },
     {
       "player_id": 346,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.0",
-      "selected_by_percent": "29.0"
+      "selected_by_percent": "29.1"
     },
     {
       "player_id": 109,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "38.4"
+      "selected_by_percent": "38.3"
     },
     {
       "player_id": 334,
@@ -933,7 +933,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 412755,
+      "entry_rank": 412754,
       "entry_last_rank": 956497,
       "league_type": "s",
       "standings": null
@@ -941,7 +941,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 412851,
+      "entry_rank": 412850,
       "entry_last_rank": 957138,
       "league_type": "s",
       "standings": null
