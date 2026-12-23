@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T22:59:54.196108+00:00",
+  "updated_at_utc": "2026-12-23T05:54:21.529861+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -131,7 +131,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 100,
       "form": "5.2",
-      "selected_by_percent": "49.8"
+      "selected_by_percent": "49.9"
     },
     {
       "player_id": 366,
@@ -155,7 +155,7 @@
       "name": "Barnes",
       "club": "NEW",
       "position": "MID",
-      "price": 6.5,
+      "price": 6.6,
       "squad_position": 8,
       "captain": false,
       "vice_captain": false,
@@ -165,7 +165,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 98,
       "form": "9.4",
-      "selected_by_percent": "24.6"
+      "selected_by_percent": "24.7"
     },
     {
       "player_id": 411,
@@ -189,7 +189,7 @@
       "name": "Evanilson",
       "club": "BOU",
       "position": "FWD",
-      "price": 6.8,
+      "price": 6.7,
       "squad_position": 10,
       "captain": false,
       "vice_captain": false,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "30.1"
+      "selected_by_percent": "30.0"
     },
     {
       "player_id": 346,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.0",
-      "selected_by_percent": "28.8"
+      "selected_by_percent": "28.9"
     },
     {
       "player_id": 109,
@@ -267,14 +267,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "38.6"
+      "selected_by_percent": "38.5"
     },
     {
       "player_id": 334,
       "name": "Muharemović",
       "club": "LEE",
       "position": "DEF",
-      "price": 5.4,
+      "price": 5.5,
       "squad_position": 15,
       "captain": false,
       "vice_captain": false,
