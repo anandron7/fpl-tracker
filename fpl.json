@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-23T20:38:19.996534+00:00",
+  "updated_at_utc": "2026-12-24T01:24:20.202817+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "29.5"
+      "selected_by_percent": "29.4"
     },
     {
       "player_id": 346,
@@ -233,7 +233,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 90,
       "form": "6.2",
-      "selected_by_percent": "28.6"
+      "selected_by_percent": "28.7"
     },
     {
       "player_id": 15,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 77,
       "form": "4.4",
-      "selected_by_percent": "19.9"
+      "selected_by_percent": "20.0"
     },
     {
       "player_id": 8,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "38.3"
+      "selected_by_percent": "38.2"
     },
     {
       "player_id": 334,
