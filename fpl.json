@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T01:07:06.819402+00:00",
+  "updated_at_utc": "2026-12-26T09:50:02.973248+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -46,7 +46,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 72,
       "form": "2.2",
-      "selected_by_percent": "42.7"
+      "selected_by_percent": "42.8"
     },
     {
       "player_id": 566,
@@ -97,7 +97,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 105,
       "form": "5.8",
-      "selected_by_percent": "55.6"
+      "selected_by_percent": "55.8"
     },
     {
       "player_id": 40,
@@ -114,7 +114,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 76,
       "form": "3.8",
-      "selected_by_percent": "42.6"
+      "selected_by_percent": "42.8"
     },
     {
       "player_id": 124,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 114,
       "form": "8.4",
-      "selected_by_percent": "78.7"
+      "selected_by_percent": "78.6"
     },
     {
       "player_id": 79,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 82,
       "form": "3.0",
-      "selected_by_percent": "26.9"
+      "selected_by_percent": "25.7"
     },
     {
       "player_id": 346,
@@ -216,7 +216,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 83,
       "form": "7.0",
-      "selected_by_percent": "29.8"
+      "selected_by_percent": "30.1"
     },
     {
       "player_id": 109,
@@ -233,7 +233,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 90,
       "form": "6.2",
-      "selected_by_percent": "28.9"
+      "selected_by_percent": "29.0"
     },
     {
       "player_id": 15,
@@ -250,7 +250,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 77,
       "form": "4.4",
-      "selected_by_percent": "20.3"
+      "selected_by_percent": "20.4"
     },
     {
       "player_id": 8,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 65,
       "form": "1.4",
-      "selected_by_percent": "37.2"
+      "selected_by_percent": "36.7"
     },
     {
       "player_id": 334,
@@ -284,7 +284,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 85,
       "form": "5.4",
-      "selected_by_percent": "15.6"
+      "selected_by_percent": "15.7"
     }
   ],
   "chips": [
