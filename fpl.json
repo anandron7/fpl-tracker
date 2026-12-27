@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-26T21:44:42.266752+00:00",
+  "updated_at_utc": "2026-12-27T05:37:26.901335+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,26 +8,26 @@
   },
   "overall": {
     "points": 1058,
-    "rank": 532715,
+    "rank": 535917,
     "event_points": 44,
-    "event_rank": 5614646
+    "event_rank": 5613803
   },
   "gameweek": {
     "current": 17,
     "entry_history": {
       "event": 17,
-      "points": 0,
-      "total_points": 1014,
-      "rank": null,
-      "rank_sort": null,
-      "overall_rank": 412852,
-      "percentile_rank": null,
-      "overall_rank_percentage": null,
+      "points": 44,
+      "total_points": 1058,
+      "rank": 5588490,
+      "rank_sort": 5623916,
+      "overall_rank": 532705,
+      "percentile_rank": 50,
+      "overall_rank_percentage": "5",
       "bank": 3,
       "value": 1031,
       "event_transfers": 0,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 11
     }
   },
   "squad": [
@@ -104,7 +104,7 @@
       "name": "Rogers",
       "club": "CHE",
       "position": "MID",
-      "price": 8.0,
+      "price": 8.1,
       "squad_position": 5,
       "captain": false,
       "vice_captain": false,
@@ -131,7 +131,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 89,
       "form": "4.8",
-      "selected_by_percent": "37.4"
+      "selected_by_percent": "37.2"
     },
     {
       "player_id": 453,
@@ -148,7 +148,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 100,
       "form": "8.2",
-      "selected_by_percent": "25.7"
+      "selected_by_percent": "25.9"
     },
     {
       "player_id": 124,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 77,
       "form": "3.7",
-      "selected_by_percent": "20.5"
+      "selected_by_percent": "20.6"
     },
     {
       "player_id": 346,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 85,
       "form": "6.2",
-      "selected_by_percent": "30.6"
+      "selected_by_percent": "30.7"
     },
     {
       "player_id": 411,
@@ -257,7 +257,7 @@
       "name": "Evanilson",
       "club": "BOU",
       "position": "FWD",
-      "price": 6.7,
+      "price": 6.6,
       "squad_position": 14,
       "captain": false,
       "vice_captain": false,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 83,
       "form": "2.7",
-      "selected_by_percent": "25.4"
+      "selected_by_percent": "25.2"
     },
     {
       "player_id": 64,
@@ -552,18 +552,18 @@
     },
     {
       "event": 17,
-      "points": 0,
-      "total_points": 1014,
-      "rank": null,
-      "rank_sort": null,
-      "overall_rank": 412852,
-      "percentile_rank": null,
-      "overall_rank_percentage": null,
+      "points": 44,
+      "total_points": 1058,
+      "rank": 5588490,
+      "rank_sort": 5623916,
+      "overall_rank": 532705,
+      "percentile_rank": 50,
+      "overall_rank_percentage": "5",
       "bank": 3,
       "value": 1031,
       "event_transfers": 0,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 11
     }
   ],
   "transfers": [
@@ -932,7 +932,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 98381,
+      "entry_rank": 98959,
       "entry_last_rank": 77250,
       "league_type": "s",
       "standings": null
@@ -940,7 +940,7 @@
     {
       "id": 249,
       "name": "USA",
-      "entry_rank": 20206,
+      "entry_rank": 20324,
       "entry_last_rank": 15616,
       "league_type": "s",
       "standings": null
@@ -948,7 +948,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 532490,
+      "entry_rank": 535689,
       "entry_last_rank": 412756,
       "league_type": "s",
       "standings": null
@@ -956,7 +956,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 532715,
+      "entry_rank": 535917,
       "entry_last_rank": 412852,
       "league_type": "s",
       "standings": null
@@ -973,8 +973,8 @@
           "entry": 2524198,
           "entry_name": "citizen",
           "player_name": "srinath tm",
-          "event_total": 73,
-          "total": 1120,
+          "event_total": 75,
+          "total": 1122,
           "is_you": false
         },
         {
@@ -982,8 +982,8 @@
           "entry": 8766928,
           "entry_name": "Bruno dos tres",
           "player_name": "Sahil Asif",
-          "event_total": 75,
-          "total": 1098,
+          "event_total": 76,
+          "total": 1099,
           "is_you": false
         },
         {
@@ -1036,8 +1036,8 @@
           "entry": 330520,
           "entry_name": "Arsenal_kr",
           "player_name": "kr goutham",
-          "event_total": 54,
-          "total": 1056,
+          "event_total": 55,
+          "total": 1057,
           "is_you": false
         },
         {
@@ -1063,8 +1063,8 @@
           "entry": 379845,
           "entry_name": "Noni To GyokerEze",
           "player_name": "Karthik MG",
-          "event_total": 58,
-          "total": 1021,
+          "event_total": 59,
+          "total": 1022,
           "is_you": false
         },
         {
@@ -1072,8 +1072,8 @@
           "entry": 7744618,
           "entry_name": "Wengerball 2.0",
           "player_name": "Nitin Natrajan",
-          "event_total": 57,
-          "total": 1008,
+          "event_total": 58,
+          "total": 1009,
           "is_you": false
         },
         {
@@ -1081,8 +1081,8 @@
           "entry": 1075587,
           "entry_name": "FC Madipakkam",
           "player_name": "Venkatesh-Adithya SHREEDHARAN",
-          "event_total": 62,
-          "total": 1003,
+          "event_total": 63,
+          "total": 1004,
           "is_you": false
         },
         {
@@ -1090,8 +1090,8 @@
           "entry": 889522,
           "entry_name": "Bwoah",
           "player_name": "Shreyas Padmanabhan",
-          "event_total": 61,
-          "total": 999,
+          "event_total": 62,
+          "total": 1000,
           "is_you": false
         },
         {
@@ -1108,8 +1108,8 @@
           "entry": 19718,
           "entry_name": "Redstuds",
           "player_name": "Harish Reddy",
-          "event_total": 48,
-          "total": 989,
+          "event_total": 49,
+          "total": 990,
           "is_you": false
         },
         {
@@ -1126,8 +1126,8 @@
           "entry": 1418774,
           "entry_name": "Ø 2 Ø 2 B",
           "player_name": "Praveen Narayanan",
-          "event_total": 48,
-          "total": 982,
+          "event_total": 49,
+          "total": 983,
           "is_you": false
         },
         {
@@ -1144,8 +1144,8 @@
           "entry": 494734,
           "entry_name": "Chèvre FC",
           "player_name": "Varun Sridhar",
-          "event_total": 36,
-          "total": 975,
+          "event_total": 37,
+          "total": 976,
           "is_you": false
         },
         {
@@ -1153,8 +1153,8 @@
           "entry": 8491589,
           "entry_name": "How Dalot can you go",
           "player_name": "muthu elango",
-          "event_total": 42,
-          "total": 959,
+          "event_total": 41,
+          "total": 958,
           "is_you": false
         },
         {
@@ -1198,7 +1198,7 @@
     {
       "id": 431163,
       "name": "NBC Sports League",
-      "entry_rank": 20269,
+      "entry_rank": 20388,
       "entry_last_rank": 15668,
       "league_type": "s",
       "standings": null
@@ -1230,20 +1230,20 @@
         },
         {
           "rank": 3,
-          "entry": 689579,
-          "entry_name": "Top4 FC",
-          "player_name": "Ashwin Kalyana Kumar",
-          "event_total": 63,
+          "entry": 679012,
+          "entry_name": "deft_SAF",
+          "player_name": "vignesh dasari",
+          "event_total": 65,
           "total": 1060,
           "is_you": false
         },
         {
           "rank": 4,
-          "entry": 679012,
-          "entry_name": "deft_SAF",
-          "player_name": "vignesh dasari",
+          "entry": 689579,
+          "entry_name": "Top4 FC",
+          "player_name": "Ashwin Kalyana Kumar",
           "event_total": 63,
-          "total": 1058,
+          "total": 1060,
           "is_you": false
         },
         {
@@ -1278,8 +1278,8 @@
           "entry": 5891192,
           "entry_name": "Cityzen",
           "player_name": "Vishwas Nalka",
-          "event_total": 46,
-          "total": 994,
+          "event_total": 47,
+          "total": 995,
           "is_you": false
         },
         {
@@ -1332,8 +1332,8 @@
           "entry": 7522694,
           "entry_name": "akuka",
           "player_name": "Akuka Belluci",
-          "event_total": 3,
-          "total": 689,
+          "event_total": 2,
+          "total": 688,
           "is_you": false
         }
       ]
@@ -1341,7 +1341,7 @@
     {
       "id": 2430021,
       "name": "Second Chance",
-      "entry_rank": 353559,
+      "entry_rank": 357037,
       "entry_last_rank": 221312,
       "league_type": "s",
       "standings": null
