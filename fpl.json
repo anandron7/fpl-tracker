@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-29T23:30:58.054668+00:00",
+  "updated_at_utc": "2026-12-30T06:11:14.872559+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -8,19 +8,19 @@
   },
   "overall": {
     "points": 1089,
-    "rank": 547026,
+    "rank": 547025,
     "event_points": 18,
-    "event_rank": 4090460
+    "event_rank": 4090806
   },
   "gameweek": {
     "current": 18,
     "entry_history": {
       "event": 18,
       "points": 18,
-      "total_points": 1071,
+      "total_points": 1089,
       "rank": 4090458,
       "rank_sort": 4115830,
-      "overall_rank": 551273,
+      "overall_rank": 547026,
       "percentile_rank": 40,
       "overall_rank_percentage": "5",
       "bank": 10,
@@ -46,14 +46,14 @@
       "chance_of_playing_next_round": 100,
       "season_points": 74,
       "form": "1.8",
-      "selected_by_percent": "42.6"
+      "selected_by_percent": "42.7"
     },
     {
       "player_id": 115,
       "name": "De Cuyper",
       "club": "BHA",
       "position": "DEF",
-      "price": 5.8,
+      "price": 5.9,
       "squad_position": 2,
       "captain": false,
       "vice_captain": false,
@@ -172,7 +172,7 @@
       "name": "Ødegaard",
       "club": "ARS",
       "position": "MID",
-      "price": 6.8,
+      "price": 6.9,
       "squad_position": 9,
       "captain": false,
       "vice_captain": false,
@@ -189,7 +189,7 @@
       "name": "Calvert-Lewin",
       "club": "LEE",
       "position": "FWD",
-      "price": 6.5,
+      "price": 6.6,
       "squad_position": 10,
       "captain": false,
       "vice_captain": false,
@@ -240,7 +240,7 @@
       "name": "Wirtz",
       "club": "LIV",
       "position": "MID",
-      "price": 8.1,
+      "price": 8.0,
       "squad_position": 13,
       "captain": false,
       "vice_captain": false,
@@ -257,7 +257,7 @@
       "name": "Evanilson",
       "club": "BOU",
       "position": "FWD",
-      "price": 6.6,
+      "price": 6.5,
       "squad_position": 14,
       "captain": false,
       "vice_captain": false,
@@ -956,7 +956,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 100985,
+      "entry_rank": 100988,
       "entry_last_rank": 101610,
       "league_type": "s",
       "standings": null
@@ -972,7 +972,7 @@
     {
       "id": 276,
       "name": "Gameweek 1",
-      "entry_rank": 546785,
+      "entry_rank": 546784,
       "entry_last_rank": 551046,
       "league_type": "s",
       "standings": null
@@ -980,7 +980,7 @@
     {
       "id": 314,
       "name": "Overall",
-      "entry_rank": 547026,
+      "entry_rank": 547025,
       "entry_last_rank": 551273,
       "league_type": "s",
       "standings": null
