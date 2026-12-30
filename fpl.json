@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T06:11:14.872559+00:00",
+  "updated_at_utc": "2026-12-30T14:13:22.359885+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -10,7 +10,7 @@
     "points": 1089,
     "rank": 547025,
     "event_points": 18,
-    "event_rank": 4090806
+    "event_rank": 4090796
   },
   "gameweek": {
     "current": 18,
@@ -148,7 +148,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 81,
       "form": "3.7",
-      "selected_by_percent": "43.8"
+      "selected_by_percent": "43.7"
     },
     {
       "player_id": 453,
@@ -182,7 +182,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 83,
       "form": "4.5",
-      "selected_by_percent": "22.1"
+      "selected_by_percent": "22.2"
     },
     {
       "player_id": 346,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 91,
       "form": "6.0",
-      "selected_by_percent": "31.5"
+      "selected_by_percent": "31.6"
     },
     {
       "player_id": 411,
@@ -267,7 +267,7 @@
       "chance_of_playing_next_round": null,
       "season_points": 83,
       "form": "1.5",
-      "selected_by_percent": "20.5"
+      "selected_by_percent": "20.4"
     },
     {
       "player_id": 124,
@@ -956,7 +956,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 100988,
+      "entry_rank": 100993,
       "entry_last_rank": 101610,
       "league_type": "s",
       "standings": null
