@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T23:32:02.316769+00:00",
+  "updated_at_utc": "2027-01-02T06:00:16.093204+00:00",
   "team_id": 2521217,
   "team_name": "15 and the Mahomies",
   "manager": {
@@ -10,17 +10,17 @@
     "points": 1167,
     "rank": 333429,
     "event_points": 14,
-    "event_rank": 1415572
+    "event_rank": 1415596
   },
   "gameweek": {
     "current": 19,
     "entry_history": {
       "event": 19,
       "points": 14,
-      "total_points": 1153,
+      "total_points": 1167,
       "rank": 1415572,
       "rank_sort": 1509739,
-      "overall_rank": 386651,
+      "overall_rank": 333429,
       "percentile_rank": 15,
       "overall_rank_percentage": "3",
       "bank": 1,
@@ -172,7 +172,7 @@
       "name": "Wirtz",
       "club": "LIV",
       "position": "MID",
-      "price": 8.1,
+      "price": 8.2,
       "squad_position": 9,
       "captain": false,
       "vice_captain": true,
@@ -199,7 +199,7 @@
       "chance_of_playing_next_round": 100,
       "season_points": 103,
       "form": "7.7",
-      "selected_by_percent": "33.4"
+      "selected_by_percent": "33.5"
     },
     {
       "player_id": 411,
@@ -274,7 +274,7 @@
       "name": "Evanilson",
       "club": "BOU",
       "position": "FWD",
-      "price": 6.5,
+      "price": 6.4,
       "squad_position": 15,
       "captain": false,
       "vice_captain": false,
@@ -583,10 +583,10 @@
     {
       "event": 19,
       "points": 14,
-      "total_points": 1153,
+      "total_points": 1167,
       "rank": 1415572,
       "rank_sort": 1509739,
-      "overall_rank": 386651,
+      "overall_rank": 333429,
       "percentile_rank": 15,
       "overall_rank_percentage": "3",
       "bank": 1,
@@ -980,7 +980,7 @@
     {
       "id": 16,
       "name": "Man Utd",
-      "entry_rank": 63961,
+      "entry_rank": 63965,
       "entry_last_rank": 73215,
       "league_type": "s",
       "standings": null
